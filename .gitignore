@@ -39,8 +39,9 @@ backups/
 # prisma client generado (se regenera con `npm install` / `npm run db:generate`)
 /src/generated/
 
-# configuracion local de Claude Code
-/.claude/
+# configuracion local de Claude Code (los comandos compartidos de .claude/commands/ si se versionan)
+/.claude/*
+!/.claude/commands/
 
 # videos y audios generados por testreel
 /testreel-output/
